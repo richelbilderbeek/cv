@@ -1,10 +1,12 @@
 # cv
 
-Curriculum vitae
+Curriculum vitae of
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/).
 
 ## Contact information
 
 - Name: Richèl J.C. Bilderbeek
+- Homepage: [https://richelbilderbeek.github.io/richelbilderbeek/](https://richelbilderbeek.github.io/richelbilderbeek/)
 - Street: ---
 - ZIP code: ---
 - City: Uppsala
